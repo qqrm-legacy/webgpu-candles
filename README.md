@@ -1,3 +1,5 @@
+> **Finished project — 2026-11-22.** Development is complete and no further changes are planned. The repository now lives in [QQRM Legacy](https://github.com/qqrm-legacy) as a public, archived project — kept as a showcase of past work.
+
 # WebGPU Candles
 
 ![WebGPU Candles dashboard with BTCUSDT selected](res/screen.png)
