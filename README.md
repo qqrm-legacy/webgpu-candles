@@ -1,4 +1,4 @@
-> **Finished project — 2026-11-22.** Development is complete and no further changes are planned. The repository now lives in [QQRM Legacy](https://github.com/qqrm-legacy) as a public, archived project — kept as a showcase of past work.
+> **Finished project — 2026-11-22.** Development is complete and no further changes are planned. The repository now lives in [QQRM Legacy](https://github.com/qqrm-legacy) as a public showcase of past work, with the demo deployed on GitHub Pages.
 
 # WebGPU Candles
 
@@ -8,8 +8,8 @@ An interactive spot-market candlestick chart rendered with WebGPU in Rust/WebAss
 
 ## Demo
 
-- [Release](https://qqrm.github.io/webgpu-candles/)
-- [Development build](https://qqrm.github.io/webgpu-candles/dev/)
+- [Release](https://qqrm-legacy.github.io/webgpu-candles/)
+- [Development build](https://qqrm-legacy.github.io/webgpu-candles/dev/)
 
 Use a browser with WebGPU enabled. Chromium-based browsers such as Chrome and Microsoft Edge are the tested targets.
 
